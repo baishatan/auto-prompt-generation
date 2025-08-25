@@ -1,0 +1,12 @@
+APScheduler
+openpyxl
+mysql-connector-python
+pandas
+uvicorn
+tenacity==8.2.2
+pocketflow
+streamlit>=1.20.0
+pydantic>=1.8.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+transformers
